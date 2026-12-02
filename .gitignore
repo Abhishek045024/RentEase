@@ -1,0 +1,22 @@
+# IntelliJ
+.idea/
+*.iml
+
+# Java / Maven
+target/
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+build/
+
+# Local configuration
+local.properties
+.env
+*.log
+
+# Generated platform files
+ios/Flutter/ephemeral/
